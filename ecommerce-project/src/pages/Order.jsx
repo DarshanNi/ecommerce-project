@@ -1,10 +1,11 @@
-import './header.css'
+import { Header } from '../components/Header'
 import './order.css'
 
 export function Order(){
     return (
     <>
     <title>Orders</title>
+    <Header />
         <div className="header">
       <div className="left-section">
         <a href="/" className="header-link">
